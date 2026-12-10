@@ -92,12 +92,21 @@ I'll report back in again in a few months.
 
 
 [^1]: I still write all my communications to other humans (or say "my agent says" when I'm dumping output to someone else). We'll see how long I can hold that line.
+
 [meat proxy]: https://meatproxy.me
+
 [CppCon talk]: https://youtu.be/92KFSD3ObrY
+
 [^2]: [this one](https://youtu.be/cV5HArLYajE) in particular is great, though not directly relevant to this post
+
 [section]: https://youtu.be/4B00hV3wmMY?t=769
+
 [one]: https://www.gdquest.com/tutorial/getting-started/learn-to/practice/
+
 [1BRC]: https://www.morling.dev/blog/one-billion-row-challenge/
+
 [Go]: https://golang.org/
+
 [DevDocs]: https://devdocs.io/
+
 [^3]: [&udm=14](https://arstechnica.com/gadgets/2024/05/google-searchs-udm14-trick-lets-you-kill-ai-search-for-good/) for the win, for as long as it lasts...
