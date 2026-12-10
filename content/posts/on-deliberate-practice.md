@@ -26,7 +26,7 @@ Personal pride/stubbornness is part of it.
 
 Pragmatically - I work somewhere which makes heavy use of its own agentic coding product. I'm oncall for "core infrastructure". When I'm getting paged, there's a non-trivial chance that product is a bit knackered. Some people hedge against that with local models - my approach is "I can debug infrastructure with credentials, a terminal, some knowledge, and the scientific method".
 
-Strategically, the previous utility argument still holds true. I'd like to be able to make *efficient* use of tokens, and not be a [meat proxy]. And from a long term perspective: I may not always work somewhere that offers to subsidise unbounded token spend for work purposes. Should that happen, I'd like to remember how computers work and actually be able to do the work.
+Strategically, the previous utility argument still holds true. I'd like to be able to make *efficient* use of tokens, and not be a [meat proxy]. And from a long term perspective: I may not always work somewhere that offers to subsidise token spend for work purposes. Should that happen, I'd like to remember how computers work and actually be able to do the work.
 
 So, we're left with a problem. How does one retain skill?
 
