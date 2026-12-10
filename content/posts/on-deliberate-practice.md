@@ -1,7 +1,7 @@
 ---
 title: "On Deliberate Practice"
 date: 2026-12-10T21:30:11+01:00
-draft: true
+draft: false
 tags: [ "learning", "practice", "artificial intelligence" ]
 ---
 
