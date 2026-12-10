@@ -32,7 +32,7 @@ So, we're left with a problem. How does one retain skill?
 
 # Practice
 
-Seredipitously, I recently ended up getting linked to Mike Acton's classic [CppCon talk] on Data Oriented Design. It's great, as are all his talks[^2], which led me down a rabbit hole of watching/listening to a bunch more of them. One of them is a recording of an internal career development/coaching talk he gave at Insomniac Games. The entire talk is worth watching, but of particular relevance is the [section] on deliberate practice.
+Seredipitously, I recently ended up getting linked to Mike Acton's classic [CppCon talk] on Data Oriented Design. It's great, as are all his talks[^2], which led me down a rabbit hole of watching/listening to a bunch more of them. One of them is a recording of an internal talk he gave at Insomniac Games. The entire thing is worth watching, but of particular relevance is the [section] on deliberate practice.
 
 There are various writeups and interpretations of this approach to practice - here's [one].
 
@@ -82,14 +82,13 @@ So some additional rules for me:
 
 It turns out that golang is really nice for this, because `go doc -http` still works (though it depends on a package outside stdlib these days).
 
-For future languages which don't have similar inbuilt offline docs, I'll use [DevDocs].
+For future languages which don't have similar inbuilt offline docs, I'll use [DevDocs] as my primary reference.
 
 # How's it going?
 
-We're on day... 3? 4? And I can write a naive implementation solving 1BRC in a couple of minutes (because it allocates all the Strings - working on getting to the point where I can just work with the underlying byte slice without constantly referring back to docs).
+We're on day... 3? 4? And I can comfortably write a naive implementation 1BRC in 30 minutes. It takes 2+ minutes to run on the full dataset, because it allocates all the Strings - working on getting to the point where I can just work with the underlying byte slice without constantly referring back to docs.
 
 I'll report back in again in a few months.
-
 
 
 [meat proxy]: https://meatproxy.me
