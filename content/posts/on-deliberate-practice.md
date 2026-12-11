@@ -50,25 +50,7 @@ For a programmer:
 
 # What am I practicing
 
-For right now, I'm repeatedly solving the [1 billion row challenge][1BRC]. Initially, I'm doing it in [Go] - when I get comfortable/bored, I'll change problems and/or languages.
-
-## Future topics
-
-### Languages/tech
-- vanilla.js
-- node.js
-- Next.js
-- C
-- Zig
-- Rust
-- HTMX
-
-### Problem spaces
-- HTTP server from scratch
-- Reimplement a bunch of base Unix utilites
-- Move the blog from Hugo to ${SOMETHING} (Bare HTML + CSS? Maybe some HTMX later?)
-- Rustlings/Ziglings
-- Advent of Code
+For right now, I'm repeatedly solving the [1 billion row challenge][1BRC]. Initially, I'm doing it in [Go] - when I get comfortable/bored, I'll change problems and/or languages. (See below.)
 
 # How am I practicing?
 
@@ -90,6 +72,23 @@ We're on day... 3? 4? And I can comfortably write a naive implementation 1BRC in
 
 I'll report back in again in a few months.
 
+# Future topics
+
+## Languages/tech
+- vanilla.js
+- node.js
+- Next.js
+- C
+- Zig
+- Rust
+- HTMX
+
+## Problem spaces
+- HTTP server from scratch
+- Reimplement a bunch of base Unix utilites
+- Move the blog from Hugo to ${SOMETHING} (Bare HTML + CSS? Maybe some HTMX later?)
+- Rustlings/Ziglings
+- Advent of Code
 
 [meat proxy]: https://meatproxy.me
 [CppCon talk]: https://youtu.be/92KFSD3ObrY
